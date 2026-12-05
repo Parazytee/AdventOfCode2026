@@ -36,5 +36,5 @@ def pt1(data):
 def pt2(data):
     print(CompareSubstrings(data))
 
-
+pt1(data)
 pt2(data2)
